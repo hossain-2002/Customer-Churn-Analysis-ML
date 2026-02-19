@@ -35,8 +35,3 @@ The dataset includes information about:
 The models were evaluated to find the best balance between precision and recall.
 - **Final Prediction:** The project includes a prediction script that takes customer data and outputs the probability of churn.
 
-## 📂 Repository Structure
-```text
-├── Untitled0.ipynb        # Main Jupyter Notebook with code and analysis
-├── README.md              # Project documentation
-└── [Dataset].csv          # The Telco dataset used for training
